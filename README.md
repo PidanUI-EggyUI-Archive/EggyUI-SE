@@ -1,7 +1,5 @@
 <div align="center">
 
-![EggyUI 宣传图](https://eggyuihub.wordpress.com/wp-content/uploads/2026/04/eggyui-poster.jpg)
-
 # EggyUI-SE
 
 ![Last Commit](https://img.shields.io/github/last-commit/EggyUI-SE/EggyUI-SE?label=最近提交)
@@ -12,6 +10,12 @@
 不修改系统核心文件，延续蛋仔视觉美学。
 
 </div>
+
+> [!IMPORTANT]
+> EggyUI 已被 PidanUI 取代。我们将不再为 EggyUI 及其分支项目提供支持。访问 [PidanUI-Team](https://github.com/PidanUI-Team) 以了解 PidanUI 的最新开发状态。
+
+> [!WARNING]
+> 本文档内容最后更新于 2026 年 5 月 23 日，其内容已过时。
 
 ## 项目简介
 

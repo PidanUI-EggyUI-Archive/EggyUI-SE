@@ -119,7 +119,6 @@
             ShowIcon = false;
             StartPosition = FormStartPosition.CenterScreen;
             Text = "手册";
-            FormClosed += HelpWindow_FormClosed;
             Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)DecorationIcon).EndInit();
             ResumeLayout(false);

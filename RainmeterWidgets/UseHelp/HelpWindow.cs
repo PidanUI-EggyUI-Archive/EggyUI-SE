@@ -1,8 +1,4 @@
-using System;
 using System.Diagnostics;
-using System.IO;
-using System.Linq;
-using System.Windows.Forms;
 using System.Xml.Linq;
 using System.Runtime.InteropServices;
 
@@ -12,9 +8,6 @@ namespace UseHelp
     {
         // 程序版本
         private const string programVersion = "1.0";
-
-        // 字体缓存
-        private FontCache fontCache = FontCache.Instance;
 
         /// <summary>
         /// 构造函数
@@ -102,24 +95,8 @@ namespace UseHelp
             }
         }
 
-        private void ApplyFont()
-        {
-            string preferredFontName = "方正兰亭圆简体_中";
-            foreach (var control in this.Controls.OfType<Control>())
-            {
-                // Preserve the current font size and style
-                float fontSize = control.Font.Size;
-                FontStyle fontStyle = control.Font.Style;
-                GraphicsUnit graphicsUnit = control.Font.Unit;
-
-                // Get the preferred font or fallback
-                control.Font = fontCache.GetFont(preferredFontName, fontSize, fontStyle, graphicsUnit);
-            }
-        }
-
         private void Form1_Load(object sender, EventArgs e)
         {
-            ApplyFont();
             try
             {
                 LoadHelpFromXML();
@@ -144,12 +121,6 @@ namespace UseHelp
         private void OnlineHelpButton_Click(object sender, EventArgs e)
         {
             VisitOnlineHelp();
-        }
-
-        private void HelpWindow_FormClosed(object sender, FormClosedEventArgs e)
-        {
-            fontCache.ClearAll();
-            fontCache.Dispose();
         }
     }
 }
